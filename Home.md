@@ -20,3 +20,11 @@ Welcome to the travis-mccutcheon wiki!
 ### Articles
 
 ## [Definitions](https://github.com/earth2travis/travis-mccutcheon/wiki/Definitions)
+
+## Project Ideas
+
+- Consume an API (Spotify, Trello)
+- Brochure site
+- Ecommerce site
+- Portfolio site
+- Game
